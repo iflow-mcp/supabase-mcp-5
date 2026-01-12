@@ -1,5 +1,5 @@
 {
-  "name": "@supabase/mcp-server-postgrest",
+  "name": "@iflow-mcp/supabase-community_mcp-server-postgrest",
   "version": "0.1.0",
   "description": "MCP server for PostgREST",
   "license": "Apache-2.0",
@@ -27,12 +27,12 @@
     }
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "catalog:",
-    "@supabase/mcp-utils": "workspace:^",
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@supabase/mcp-utils": "^0.1.0",
     "@supabase/sql-to-rest": "^0.1.8"
   },
   "peerDependencies": {
-    "zod": "catalog:"
+    "zod": "^3.23.8"
   },
   "devDependencies": {
     "@supabase/auth-js": "^2.67.3",
@@ -43,6 +43,6 @@
     "tsx": "^4.19.2",
     "typescript": "^5.6.3",
     "vitest": "^2.1.9",
-    "zod": "catalog:"
+    "zod": "^3.23.8"
   }
 }
